@@ -1,0 +1,204 @@
+/* ==========================================
+   BRIDE-SIDE INVITATION - ADDITIONAL STYLES
+   Suzata & Niranjan
+   ========================================== */
+
+/* ========== BRIDE-SPECIFIC OVERRIDES ========== */
+
+/* Bride Seal */
+.bride-seal {
+    background: linear-gradient(135deg, #FF1493, #C71585) !important;
+}
+
+/* Bride-First Ordering */
+.bride-first .bride {
+    order: 1;
+    color: #FF1493 !important;
+}
+
+.bride-first .and {
+    order: 2;
+}
+
+.bride-first .groom {
+    order: 3;
+    color: var(--maroon-dark);
+}
+
+/* Bride Version Wedding Details */
+.wedding-details.bride-version {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bride-version .bride-details {
+    order: 1;
+}
+
+.bride-version .ampersand {
+    order: 2;
+}
+
+.bride-version .groom-details {
+    order: 3;
+}
+
+/* Bride Name Emphasis */
+.bride-name-main {
+    font-size: clamp(50px, 10vw, 70px) !important;
+    background: linear-gradient(135deg, #FF1493, #FF69B4, #FFB6C1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: bride-shimmer 3s ease-in-out infinite;
+}
+
+@keyframes bride-shimmer {
+    0%, 100% {
+        filter: brightness(100%) drop-shadow(0 2px 8px rgba(255, 20, 147, 0.3));
+    }
+    50% {
+        filter: brightness(120%) drop-shadow(0 4px 16px rgba(255, 20, 147, 0.5));
+    }
+}
+
+/* Event Info Enhancements */
+.event-date-sub {
+    font-size: clamp(14px, 2.5vw, 16px);
+    color: rgba(255, 255, 255, 0.8);
+    margin: 5px 0 15px;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.venue-divider {
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold-bright), transparent);
+    margin: 25px auto;
+}
+
+/* ========== TRADITIONAL CARD PAGE ========== */
+.traditional-card-page {
+    background: linear-gradient(135deg, #FFF8DC 0%, #FFFAF0 100%);
+    padding: 80px 20px;
+}
+
+.card-container {
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card-frame {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    margin: 40px auto;
+    max-width: 800px;
+    border: 5px solid var(--gold-medium);
+    position: relative;
+}
+
+.card-frame::before,
+.card-frame::after {
+    content: '';
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border: 3px solid var(--maroon-dark);
+}
+
+.card-frame::before {
+    top: 10px;
+    left: 10px;
+    border-right: none;
+    border-bottom: none;
+}
+
+.card-frame::after {
+    bottom: 10px;
+    right: 10px;
+    border-left: none;
+    border-top: none;
+}
+
+.traditional-card-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: transform 0.5s ease;
+}
+
+.traditional-card-img:hover {
+    transform: scale(1.02);
+}
+
+.card-caption {
+    font-family: var(--font-serif);
+    font-size: clamp(18px, 3vw, 24px);
+    color: var(--maroon-dark);
+    margin-top: 30px;
+    font-style: italic;
+}
+
+/* ========== BRIDE FOOTER ========== */
+.bride-footer {
+    background: linear-gradient(135deg, #FF1493 0%, #C71585 100%);
+}
+
+.bride-family-blessing {
+    margin-bottom: 30px;
+}
+
+.blessing-text {
+    font-size: clamp(14px, 2.5vw, 16px);
+    color: rgba(255, 255, 255, 0.8);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.family-names {
+    font-family: var(--font-serif);
+    font-size: clamp(24px, 5vw, 32px);
+    color: var(--gold-bright);
+    font-weight: 700;
+}
+
+.contact-info {
+    margin-top: 30px;
+}
+
+.contact-info p {
+    font-size: clamp(13px, 2.5vw, 15px);
+    color: rgba(255, 255, 255, 0.9);
+    margin: 10px 0;
+}
+
+/* ========== RESPONSIVE ADJUSTMENTS ========== */
+@media (max-width: 768px) {
+    .card-frame {
+        padding: 15px;
+        border-width: 3px;
+    }
+    
+    .card-frame::before,
+    .card-frame::after {
+        width: 30px;
+        height: 30px;
+        border-width: 2px;
+    }
+}
+
+@media (max-width: 480px) {
+    .traditional-card-page {
+        padding: 60px 15px;
+    }
+    
+    .card-frame {
+        padding: 10px;
+    }
+}
